@@ -128,7 +128,7 @@ def make_qr_wallpaper(
 
 if __name__ == "__main__":
     url = input("Enter the URL for the QR code: ").strip()
-    logo_path = input("Enter the filename of the logo (e.g. SLLogo.png): ").strip()
+    logo_path = input("Enter the filename of the logo: ").strip()
     output_name = input("Enter the output filename (e.g. my_wallpaper): ").strip()
     if not output_name.lower().endswith(".png"):
         output_name += ".png"
